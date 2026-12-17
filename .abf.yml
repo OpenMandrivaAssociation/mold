@@ -1,2 +1,3 @@
 sources:
-  mold-2.42.0.tar.gz: c2879a12b7b236c81211815a6af68c3c7b511713
+  vendor.tar.xz: 7d20073d0745d9db022d79a829af9ec9184fa5ca
+  mold-3.0.0.tar.gz: e3bde8cefe0739e2585c9550edfb6cf5b7c86d24
