@@ -9,7 +9,7 @@ Group:   Development
 License: MIT
 URL:     https://github.com/rui314/mold
 Source0: https://github.com/rui314/mold/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
-Source0: vendor.tar.xz
+Source1: vendor.tar.xz
 
 BuildRequires: rust-packaging
 BuildRequires: pkgconfig(libxxhash)
