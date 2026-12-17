@@ -34,6 +34,21 @@ export MOLD_LIBDIR=%{_libdir}
 # use system zstd
 export ZSTD_SYS_USE_PKG_CONFIG=1
 
+mkdir -p .cargo
+
+cat >> .cargo/config.toml << EOF
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source."git+https://github.com/rui314/mimalloc_rust?rev=3979460494f1cd1e7f936cb8e10f41e927c9f698"]
+git = "https://github.com/rui314/mimalloc_rust"
+rev = "3979460494f1cd1e7f936cb8e10f41e927c9f698"
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"
+EOF
+
 cargo build --release --offline --features system-allocator
 
 %install
