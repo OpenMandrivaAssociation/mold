@@ -63,6 +63,7 @@ ln -sf ../../bin/mold %{buildroot}%{_libexecdir}/mold/ld
 install -D -m 0644 docs/mold.1 %{buildroot}%{_mandir}/man1/mold.1
 ln -sf mold.1 %{buildroot}%{_mandir}/man1/ld.mold.1
 install -D -m 0644 LICENSE %{buildroot}%{_docdir}/mold/LICENSE
+
 %files
 %{_bindir}/mold
 %{_bindir}/ld.mold
