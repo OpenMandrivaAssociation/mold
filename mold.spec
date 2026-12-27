@@ -16,6 +16,7 @@ BuildRequires: pkgconfig(libxxhash)
 BuildRequires: pkgconfig(openssl)
 BuildRequires: pkgconfig(zlib)
 BuildRequires: pkgconfig(libzstd)
+BuildRequires: pkgconfig(mimalloc)
  
 %description
 mold is a faster drop-in replacement for existing Unix linkers.
