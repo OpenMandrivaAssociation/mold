@@ -62,7 +62,7 @@ export MOLD_LIBDIR=%{_libdir}
 # the same layout by hand into the openSUSE paths.
 install -D -m 0755 target/release/mold %{buildroot}%{_bindir}/mold
 ln -sf mold %{buildroot}%{_bindir}/ld.mold
-install -D -m 0755 target/release/mold-wrapper.so %{buildroot}%{_libdir}/mold/mold-wrapper.so
+#install -D -m 0755 target/release/mold-wrapper.so %{buildroot}%{_libdir}/mold/mold-wrapper.so
 install -d %{buildroot}%{_libexecdir}/mold
 ln -sf ../../bin/mold %{buildroot}%{_libexecdir}/mold/ld
 install -D -m 0644 docs/mold.1 %{buildroot}%{_mandir}/man1/mold.1
