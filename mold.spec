@@ -16,7 +16,7 @@ BuildRequires: pkgconfig(libxxhash)
 BuildRequires: pkgconfig(openssl)
 BuildRequires: pkgconfig(zlib)
 BuildRequires: pkgconfig(libzstd)
-BuildRequires: pkgconfig(mimalloc)
+#BuildRequires: pkgconfig(mimalloc)
  
 %description
 mold is a faster drop-in replacement for existing Unix linkers.
@@ -50,7 +50,11 @@ replace-with = "vendored-sources"
 directory = "vendor"
 EOF
 
-cargo build --release --offline --features system-allocator
+cargo build --release --offline
+### FIXME
+# Disable system-allocator for now. It replaces the bundled mimalloc with the system version. Version 3.5.3 is required, whereas OMV currently uses version 2.X.
+# so keep disabled for now, or update system mimalloc.
+#--features system-allocator
 
 %install
 export MOLD_LIBDIR=%{_libdir}
