@@ -75,7 +75,6 @@ install -D -m 0644 LICENSE %{buildroot}%{_docdir}/mold/LICENSE
 %dir %{_libdir}/mold
 %{_libexecdir}/mold/ld
 %dir %{_libexecdir}/mold
-%{_libdir}/mold/mold-wrapper.so
 %{_mandir}/man1/mold.1*
 %{_mandir}/man1/ld.mold.1*
 %dir %{_docdir}/mold
